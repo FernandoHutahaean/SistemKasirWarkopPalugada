@@ -1,0 +1,18 @@
+WARKOP PALUGADA V2
+Instalasi XAMPP
+
+1. Ekstrak arsip di htdocs. Pastikan htdocs/warkop_palugada_v2 berisi login.php.
+2. Jalankan Apache dan MySQL. Impor database.sql di phpMyAdmin. Skrip memilih db_warkop_palugada_v2 sendiri. Impor ulang mengganti isi tabel v2 dengan data contoh.
+3. Jalankan cek-php.cmd dari Command Prompt untuk pemeriksaan sintaks seluruh PHP menggunakan PHP XAMPP.
+4. Buka http://localhost/warkop_palugada_v2/ lalu masuk sebagai admin dengan password admin123. Konfigurasi koneksi awal menggunakan localhost, root, dan kata sandi MySQL kosong.
+5. Bootstrap, Chart.js, Font Awesome, dan font web dimuat dari CDN dan membutuhkan koneksi internet saat pertama kali digunakan.
+
+Data awal
+58 pilihan jual dalam empat kategori. Coffee & Latte serta Kopi Simple merupakan subbagian Minuman Warkop. Varian dengan harga tersendiri memiliki item kasir tersendiri. Dua harga dikonfirmasi pemilik: Roti Bakar Coklat Seres Rp 10.000 dan Pisang Nugget Coklat Rp 12.000.
+Resep, takaran, harga beli, jumlah stok, dan 14 transaksi selama tujuh hari merupakan simulasi untuk pengujian. Stok awal adalah saldo pada saat impor. Batas peringatan mengikuti aplikasi lama, yaitu stok 5 atau kurang. Telur dan sosis masing-masing memiliki saldo 5.
+Pembatalan mengubah status transaksi menjadi Batal. Sesuai keputusan pemilik, saldo stok tetap seperti sesudah penjualan. Pengecekan ketersediaan di layar kasir memakai saldo waktu katalog dibuka. Backend lama tetap menggunakan alur pengurangan stok aslinya.
+QRIS bawaan merupakan gambar demonstrasi.
+
+Foto
+Setiap menu sudah memiliki kartu JPEG lokal. Untuk mencari foto nyata, masuk sebagai admin dan buka http://localhost/warkop_palugada_v2/fetch_menu_images.php. Aktifkan cURL dan GD di PHP XAMPP. Biarkan halaman terbuka hingga selesai. Skrip melakukan pencarian berdasarkan nama dan kata kunci per menu, lalu menulis JPEG hanya jika hasil unduhan dapat dibaca sebagai gambar. Apabila tidak ditemukan foto, kartu sebelumnya tetap tampil.
+Periksa kecocokan foto dan ketentuan penggunaan melalui tautan sumber. Untuk mengganti pilihan, gunakan foto sendiri melalui Data Menu atau pilih Salin alamat gambar di Google Images dan masukkan alamat langsung tersebut. Tautan halaman hasil penelusuran tidak berisi data gambar.

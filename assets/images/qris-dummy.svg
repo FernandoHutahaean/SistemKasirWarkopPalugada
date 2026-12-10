@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 450" width="100%" height="100%">
+  <!-- Container -->
+  <rect width="350" height="450" rx="16" fill="#ffffff"/>
+  
+  <!-- Header QRIS Red Ribbon -->
+  <path d="M 0,0 L 350,0 L 350,70 L 0,70 Z" fill="#ea2427"/>
+  <text x="175" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="28" fill="#ffffff" letter-spacing="4">QRIS</text>
+  <text x="175" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="10" fill="#ffffff">STANDAR PEMBAYARAN NASIONAL</text>
+
+  <!-- Merchant Info -->
+  <text x="175" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="#111111">WARKOP PALUGADA</text>
+  <text x="175" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-weight="500" font-size="12" fill="#666666">NMID: ID1026090900123</text>
+
+  <!-- Dummy QR Code Pattern -->
+  <g transform="translate(55, 140)">
+    <rect width="240" height="240" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+    
+    <!-- Outer Corners -->
+    <!-- Top Left Corner -->
+    <rect x="15" y="15" width="60" height="60" fill="#000000"/>
+    <rect x="25" y="25" width="40" height="40" fill="#ffffff"/>
+    <rect x="35" y="35" width="20" height="20" fill="#000000"/>
+
+    <!-- Top Right Corner -->
+    <rect x="165" y="15" width="60" height="60" fill="#000000"/>
+    <rect x="175" y="25" width="40" height="40" fill="#ffffff"/>
+    <rect x="185" y="35" width="20" height="20" fill="#000000"/>
+
+    <!-- Bottom Left Corner -->
+    <rect x="15" y="165" width="60" height="60" fill="#000000"/>
+    <rect x="25" y="175" width="40" height="40" fill="#ffffff"/>
+    <rect x="35" y="185" width="20" height="20" fill="#000000"/>
+
+    <!-- Random QR Data Blocks -->
+    <rect x="90" y="20" width="15" height="45" fill="#000"/>
+    <rect x="120" y="15" width="25" height="15" fill="#000"/>
+    <rect x="90" y="80" width="40" height="15" fill="#000"/>
+    <rect x="15" y="90" width="45" height="15" fill="#000"/>
+    <rect x="20" y="120" width="25" height="25" fill="#000"/>
+    <rect x="90" y="110" width="60" height="20" fill="#000"/>
+    <rect x="165" y="90" width="20" height="50" fill="#000"/>
+    <rect x="200" y="100" width="25" height="35" fill="#000"/>
+    <rect x="110" y="145" width="30" height="30" fill="#000"/>
+    <rect x="150" y="165" width="40" height="20" fill="#000"/>
+    <rect x="100" y="190" width="45" height="30" fill="#000"/>
+    <rect x="160" y="195" width="55" height="25" fill="#000"/>
+    <rect x="65" y="150" width="20" height="40" fill="#000"/>
+    <rect x="190" y="150" width="25" height="25" fill="#000"/>
+
+    <!-- Center Warkop Icon -->
+    <circle cx="120" cy="120" r="22" fill="#ff6b00"/>
+    <text x="120" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="14" fill="#ffffff">PLG</text>
+  </g>
+
+  <!-- Footer Info -->
+  <text x="175" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#111111">GPN &amp; QRIS TERHUBUNG</text>
+  <text x="175" y="428" text-anchor="middle" font-family="Arial, sans-serif" font-weight="500" font-size="11" fill="#777777">BCA, Mandiri, BRI, BNI, GoPay, OVO, ShopeePay, Dana</text>
+</svg>

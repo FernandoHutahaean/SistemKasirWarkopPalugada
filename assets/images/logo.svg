@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="redGlow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#ff1a1a"/>
+      <stop offset="100%" stop-color="#990000"/>
+    </radialGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c0303"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Circle -->
+  <circle cx="250" cy="250" r="240" fill="url(#bgGrad)" stroke="#ff6b00" stroke-width="8"/>
+  <circle cx="250" cy="250" r="228" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="8 6" opacity="0.6"/>
+
+  <!-- Top Red Semi Circle -->
+  <path d="M 30,250 A 220,220 0 0,1 470,250 Z" fill="url(#redGlow)"/>
+  
+  <!-- Industrial Distressed Slash -->
+  <path d="M 50,250 L 450,250 L 470,270 L 30,270 Z" fill="#000000" opacity="0.8"/>
+
+  <!-- Coffee & Steam Icon Silhouette -->
+  <g transform="translate(180, 75) scale(0.7)">
+    <!-- Steam -->
+    <path d="M 60,30 Q 75,10 60,0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 100,35 Q 115,15 100,5" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 140,30 Q 155,10 140,0" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    
+    <!-- Mug Body -->
+    <path d="M 40,50 L 160,50 L 145,150 C 145,170 125,180 100,180 C 75,180 55,170 55,150 Z" fill="#15191c" stroke="#ffffff" stroke-width="7"/>
+    <!-- Handle -->
+    <path d="M 155,70 C 190,70 190,130 150,135" fill="none" stroke="#ffffff" stroke-width="7"/>
+  </g>
+
+  <!-- Typography: WARKOP PALUGADA -->
+  <text x="250" y="325" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial Black, sans-serif" font-weight="900" font-size="34" fill="#ffffff" letter-spacing="3">WARKOP PALUGADA</text>
+
+  <!-- Divider Line -->
+  <line x1="120" y1="348" x2="380" y2="348" stroke="#ff6b00" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="250" cy="348" r="5" fill="#ffffff"/>
+
+  <!-- EST 2026 -->
+  <text x="250" y="390" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-weight="800" font-size="24" fill="#ff6b00" letter-spacing="6">EST 2026</text>
+  
+  <!-- Outer Industrial Gear Ring -->
+  <circle cx="250" cy="250" r="244" fill="none" stroke="#ff6b00" stroke-width="2" opacity="0.4"/>
+</svg>
