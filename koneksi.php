@@ -123,5 +123,10 @@ function get_settings($pdo) {
 function menu_photo_url($value) {
     if (!$value) return 'assets/images/logo.png';
     if (filter_var($value, FILTER_VALIDATE_URL) && preg_match('~^https?://~i', $value)) return $value;
-    return 'assets/images/' . $value;
+    $rel = 'assets/images/' . $value;
+    $abs = __DIR__ . '/' . $rel;
+    if (is_file($abs)) {
+        return $rel . '?v=' . filemtime($abs);
+    }
+    return $rel;
 }
